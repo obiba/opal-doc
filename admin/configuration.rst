@@ -215,6 +215,10 @@ For example:
 
   Copy these files with Opal stopped. A copy made while Opal writes to the database can be inconsistent: it may open after a restore and fail later, when Opal reads the damaged part. The same applies to the H2 databases in **OPAL_HOME/data/h2**.
 
+.. note::
+
+  A damaged embedded database can usually be recovered, see :ref:`config-db-recovery`.
+
 .. _config-db-migration:
 
 Moving the Configuration Database to PostgreSQL
