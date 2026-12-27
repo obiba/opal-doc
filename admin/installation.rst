@@ -313,6 +313,7 @@ Environment Variable                Description
 ``AGATE_URL``                       Agate server URL (optional).
 ``AGATE_HOST``                      [Deprecated, use ``AGATE_URL``] Agate server host (optional).
 ``AGATE_PORT``                      [Deprecated, use ``AGATE_URL``] Agate server port, default is ``8444``.
+``AGATE_APPLICATION_KEY``           Key of the ``opal`` application in Agate (optional, see ``org.obiba.realm.service.key`` setting). Applied at each start.
 ``ROCK_HOSTS``                      Comma separated Rock R server URLs, for R server discovery (optional, but recommended).
 ``ROCK_ADMINISTRATOR_USER``         Default Rock server administrator user name (optional).
 ``ROCK_ADMINISTRATOR_PASSWORD``     Default Rock server administrator user password (optional).

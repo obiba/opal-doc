@@ -134,8 +134,14 @@ Property                         Description
 ``org.obiba.realm.url``          Address to connect to Agate server. Default is https://localhost:8444. To disable Agate connection, specify an empty value for this property.
 ``org.obiba.realm.publicUrl``    Public address to create a link from Opal's user profile page to the Agate's one where personal information, password and two-factor authentication can be managed. Default is empty.
 ``org.obiba.realm.service.name`` Application name of this Opal instance in Agate. Default is ``opal``.
-``org.obiba.realm.service.key``  Application key of this Opal instance in Agate. Default is ``changeit``.
+``org.obiba.realm.service.key``  Application key of this Opal instance in Agate. Default is ``changeit``, which must be changed (see below).
 ================================ =========================================================================
+
+The key must be the same as the one of the ``opal`` application in Agate. From version 5.1.6, a new Agate server has no key for this application: an Agate administrator must set one before Agate users can sign in to Opal.
+
+.. warning::
+
+  Agate servers installed with version 5.1.5 or earlier have the publicly known key ``changeit``, and upgrading Agate does not change it. Set a new key in Agate and in ``org.obiba.realm.service.key``, then restart Opal.
 
 System Identifiers Generation Configuration
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
